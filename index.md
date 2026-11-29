@@ -29,6 +29,13 @@ Systems architect and Linux systems professional with 20+ years of experience bu
 |-----------------------------------------------------------|
 | January 2024 – Present                                    |
 
+### SimpleSnake - Educational RL Sandbox
+*November 2026*
+[**SimpleSnake**](https://simplesnake.osoyalce.com) is a port of Patrick Loeber's AI Snake Game code. The code was completely rewritten and Plotly replaced MatPlotlib. The code is simple and extensively commented for a focus on eduation.
+
+**TechStack:**
+[Python](https://www.python.org/), [Plotly](https://plotly.com), [PyTorch](https://pytorch.org/), [PySide6/Qt](https://www.qt.io/development/qt-framework/python-bindings).
+
 ### LlamaSrv - Self-Hosted LLM Service
 *November 2026*
 [**LlamaSrv**](https://llamasrv.osoyalce.com) is a self-hosted service that provides the backend infrastructure to house an AI model. Multiple AI enabled applications can use this service concurrently. Built using [BMForge](https://bmforge.osoyalce.com).
@@ -114,7 +121,7 @@ The [Ax3l Project](https://ax3l.osoyalce.com) project uses a locally hosted LLM 
 - Provides [live experiment data](https://snakeweb.osoyalce.com)
 
 **Tech Stack:**
-[Python](https://www.python.org/), [ZeroMQ](https://zeromq.org/), [MariaDb](https://www.mariadb.com/), [Plotly](https://plotly.com), [Jinja2](https://jinja.palletsprojects.com/en/stable/), [llama.cpp](https://llama-cpp.com/), and [Qwen 3.5 4B](https://huggingface.co/Qwen/Qwen3.5-4B).
+[Python](https://www.python.org/), [ZeroMQ](https://zeromq.org/), [MariaDb](https://www.mariadb.com/), [Plotly](https://plotly.com), [Jinja2](https://jinja.palletsprojects.com/en/stable/), [llama.cpp](https://llama-cpp.com/), [PyTorch](https://pytorch.org/), and [Qwen 3.5 4B](https://huggingface.co/Qwen/Qwen3.5-4B).
 
 ### Snake Lab Server - Simulation Server
 *September 2026*
