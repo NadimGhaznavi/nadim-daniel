@@ -32,7 +32,7 @@ Systems architect and Linux systems professional with 20+ years of experience bu
 ### Ax3l 3.x Project - Autonomous LLM Agent tunes Neural Network
 *December 2026*
 
-The [Ax3l 5.x Project](https://ax3l.osoyalce.com/ver3.x) project uses a locally hosted LLM to tune a simple Transformer Neural Network. This version uses vision and a more holistic view of the experiment.
+The [Ax3l 5.x Project](https://ax3l.osoyalce.com/) project uses a locally hosted LLM to tune a simple Transformer Neural Network. This version uses vision and a more holistic view of the experiment.
 
 - Uses the Snake Lab Server to run simulations
 - Simulation results are split into 4 views with images
