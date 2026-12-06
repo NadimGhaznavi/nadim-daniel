@@ -29,7 +29,7 @@ Systems architect and Linux systems professional with 20+ years of experience bu
 |-----------------------------------------------------------|
 | January 2024 – Present                                    |
 
-### Ax3l 3.x Project - Autonomous LLM Agent tunes Neural Network
+### Ax3l 5.x Project - Autonomous LLM Agent tunes Neural Network
 *December 2026*
 
 The [Ax3l 5.x Project](https://ax3l.osoyalce.com/) project uses a locally hosted LLM to tune a simple Transformer Neural Network. This version uses vision and a more holistic view of the experiment.
