@@ -29,6 +29,20 @@ Systems architect and Linux systems professional with 20+ years of experience bu
 |-----------------------------------------------------------|
 | January 2024 – Present                                    |
 
+### Ax3l 3.x Project - Autonomous LLM Agent tunes Neural Network
+*December 2026*
+
+The [Ax3l 5.x Project](https://ax3l.osoyalce.com/ver3.x) project uses a locally hosted LLM to tune a simple Transformer Neural Network. This version uses vision and a more holistic view of the experiment.
+
+- Uses the Snake Lab Server to run simulations
+- Simulation results are split into 4 views with images
+- Prompt LLM for a new better, per-view, configuration
+- Provides a rich reporting layer
+- Provides [live experiment data](https://ax3l.osoyalce.com/live)
+
+**Tech Stack:**
+[Python](https://www.python.org/), [ZeroMQ](https://zeromq.org/), [MariaDb](https://www.mariadb.com/), [Plotly](https://plotly.com), [Jinja2](https://jinja.palletsprojects.com/en/stable/), [llama.cpp](https://llama-cpp.com/), [PyTorch](https://pytorch.org/), and [Qwen 3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B).
+
 ### SimpleSnake - Educational RL Sandbox
 *November 2026*
 [**SimpleSnake**](https://simplesnake.osoyalce.com) is a port of Patrick Loeber's AI Snake Game code. The code was completely rewritten and Plotly replaced MatPlotlib. The code is simple and extensively commented for a focus on eduation.
@@ -109,10 +123,10 @@ The [BMGeoIP Service](https://bmgeoip.osoyalce.com) maps IP addresses to physica
 **Tech Stack:**
 [Python](https://www.python.org/), [ZeroMQ](https://zeromq.org/), [MariaDb](https://www.mariadb.com/), [Jinja2](https://jinja.palletsprojects.com/en/stable/), [cron](https://en.wikipedia.org/wiki/Cron), [ipapi.is](https://ipapi.is/)
 
-### Ax3l Project - Autonomous LLM Agent tunes Neural Network
+### Ax3l 3.x Project - Autonomous LLM Agent tunes Neural Network
 *September 2026*
 
-The [Ax3l Project](https://ax3l.osoyalce.com) project uses a locally hosted LLM to tune a simple Recurrent Neural Network. 
+The [Ax3l 3.x Project](https://ax3l.osoyalce.com/ver3.x) project uses a locally hosted LLM to tune a simple Recurrent Neural Network. 
 
 - Uses the Snake Lab Server to run simulations
 - Passes simulation results to the LLM
